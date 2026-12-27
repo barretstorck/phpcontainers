@@ -1,5 +1,5 @@
-last_run_utc:   2026-12-22T12:45:32Z
+last_run_utc:   2026-12-27T11:50:33Z
 trigger:        schedule
 build_result:   success
-bases_changed:  ["8.5-apache","8.5-fpm"]
-run_url:        https://github.com/barretstorck/phpcontainers/actions/runs/51059906642
+bases_changed:  ["8.5-cli"]
+run_url:        https://github.com/barretstorck/phpcontainers/actions/runs/52103747707
